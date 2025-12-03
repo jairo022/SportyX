@@ -6,33 +6,256 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXFileReference section */
-		41BEBF2C2EB968B6000F89C3 /* SportXIOSP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SportXIOSP.app; sourceTree = BUILT_PRODUCTS_DIR; };
-/* End PBXFileReference section */
+/* Begin PBXBuildFile section */
+		415F13EF2ED7ACD900839337 /* AdminProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 415F13EE2ED7ACD900839337 /* AdminProfileView.swift */; };
+		415F13F12ED7CEF600839337 /* DebugCartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 415F13F02ED7CEEE00839337 /* DebugCartView.swift */; };
+		41756F502EB96DEC006C2AFF /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 41756F4F2EB96DEC006C2AFF /* FirebaseFirestore */; };
+		41756F522EB96E23006C2AFF /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 41756F512EB96E23006C2AFF /* FirebaseCore */; };
+		41756F542EB96E35006C2AFF /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 41756F532EB96E35006C2AFF /* FirebaseAuth */; };
+		41756F5C2EBAA702006C2AFF /* SportXIOSPApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F592EBAA702006C2AFF /* SportXIOSPApp.swift */; };
+		41756F5D2EBAA702006C2AFF /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 41756F562EBAA702006C2AFF /* Assets.xcassets */; };
+		41756F5E2EBAA702006C2AFF /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 41756F582EBAA702006C2AFF /* GoogleService-Info.plist */; };
+		41756F632EBAA791006C2AFF /* User.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F622EBAA791006C2AFF /* User.swift */; };
+		41756F652EBAA800006C2AFF /* SportItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F642EBAA800006C2AFF /* SportItem.swift */; };
+		41756F672EBAA837006C2AFF /* CartItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F662EBAA837006C2AFF /* CartItem.swift */; };
+		41756F692EBAA85C006C2AFF /* Order.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F682EBAA85C006C2AFF /* Order.swift */; };
+		41756F6E2EBAA8DB006C2AFF /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F6D2EBAA8DB006C2AFF /* UserRole.swift */; };
+		41756F702EBAA949006C2AFF /* ItemCategory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F6F2EBAA949006C2AFF /* ItemCategory.swift */; };
+		41756F722EBAA9A6006C2AFF /* ItemCondition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F712EBAA9A6006C2AFF /* ItemCondition.swift */; };
+		41756F742EBAAA13006C2AFF /* OrderStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F732EBAAA13006C2AFF /* OrderStatus.swift */; };
+		41756F772EBAAA93006C2AFF /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F762EBAAA93006C2AFF /* AuthViewModel.swift */; };
+		41756F792EBAAAC2006C2AFF /* ItemViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F782EBAAAC2006C2AFF /* ItemViewModel.swift */; };
+		41756F7B2EBAAADC006C2AFF /* CartViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F7A2EBAAADC006C2AFF /* CartViewModel.swift */; };
+		41756F7D2EBAAAF9006C2AFF /* OrderViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F7C2EBAAAF9006C2AFF /* OrderViewModel.swift */; };
+		41756F7F2EBAAB16006C2AFF /* UserManagementViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F7E2EBAAB16006C2AFF /* UserManagementViewModel.swift */; };
+		41756F832EBAB0B5006C2AFF /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F822EBAB0B5006C2AFF /* LoginView.swift */; };
+		41756F852EBAB0C4006C2AFF /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756F842EBAB0C4006C2AFF /* SignUpView.swift */; };
+		41756FA72EBAB5E7006C2AFF /* UserTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756FA62EBAB5E7006C2AFF /* UserTabView.swift */; };
+		41756FA92EBAB611006C2AFF /* MarketplaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756FA82EBAB611006C2AFF /* MarketplaceView.swift */; };
+		41756FAB2EBAB627006C2AFF /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756FAA2EBAB627006C2AFF /* CartView.swift */; };
+		41756FAD2EBAB636006C2AFF /* OrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756FAC2EBAB636006C2AFF /* OrdersView.swift */; };
+		41756FAF2EBAB6A0006C2AFF /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41756FAE2EBAB6A0006C2AFF /* ProfileView.swift */; };
+		4177F9222EC13A9700B4354E /* ItemRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F9212EC13A9700B4354E /* ItemRowView.swift */; };
+		4177F9242EC13AC900B4354E /* OrderCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F9232EC13AC900B4354E /* OrderCardView.swift */; };
+		4177F9262EC13C2000B4354E /* UserCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F9252EC13C2000B4354E /* UserCardView.swift */; };
+		4177F9282EC13C7B00B4354E /* CartItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F9272EC13C7B00B4354E /* CartItemView.swift */; };
+		4177F92A2EC13CD300B4354E /* SearchBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F9292EC13CD300B4354E /* SearchBarView.swift */; };
+		4177F92C2EC13D0500B4354E /* EmptyStateView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F92B2EC13D0500B4354E /* EmptyStateView.swift */; };
+		4177F92E2EC1A20700B4354E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F92D2EC1A20700B4354E /* ContentView.swift */; };
+		4177F9302EC1A2E800B4354E /* CheckoutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4177F92F2EC1A2E800B4354E /* CheckoutView.swift */; };
+		41E456DC2EC11FE700D7FC76 /* AdminTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456DB2EC11FE700D7FC76 /* AdminTabView.swift */; };
+		41E456F82EC131FA00D7FC76 /* AdminUsersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456F72EC131FA00D7FC76 /* AdminUsersView.swift */; };
+		41E456FA2EC1331E00D7FC76 /* AdminItemsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456F92EC1331E00D7FC76 /* AdminItemsView.swift */; };
+		41E456FC2EC1335500D7FC76 /* AdminOrdersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456FB2EC1335500D7FC76 /* AdminOrdersView.swift */; };
+		41E456FE2EC1338800D7FC76 /* AdminAddItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456FD2EC1338800D7FC76 /* AdminAddItemView.swift */; };
+		41E457002EC133CB00D7FC76 /* AdminEditItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E456FF2EC133CB00D7FC76 /* AdminEditItemView.swift */; };
+/* End PBXBuildFile section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		41BEBF2E2EB968B6000F89C3 /* SportXIOSP */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SportXIOSP;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
+/* Begin PBXFileReference section */
+		415F13EE2ED7ACD900839337 /* AdminProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminProfileView.swift; sourceTree = "<group>"; };
+		415F13F02ED7CEEE00839337 /* DebugCartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DebugCartView.swift; sourceTree = "<group>"; };
+		415F13F62ED7D5A800839337 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		41756F562EBAA702006C2AFF /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		41756F582EBAA702006C2AFF /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		41756F592EBAA702006C2AFF /* SportXIOSPApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportXIOSPApp.swift; sourceTree = "<group>"; };
+		41756F622EBAA791006C2AFF /* User.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = User.swift; sourceTree = "<group>"; };
+		41756F642EBAA800006C2AFF /* SportItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SportItem.swift; sourceTree = "<group>"; };
+		41756F662EBAA837006C2AFF /* CartItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItem.swift; sourceTree = "<group>"; };
+		41756F682EBAA85C006C2AFF /* Order.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Order.swift; sourceTree = "<group>"; };
+		41756F6D2EBAA8DB006C2AFF /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		41756F6F2EBAA949006C2AFF /* ItemCategory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemCategory.swift; sourceTree = "<group>"; };
+		41756F712EBAA9A6006C2AFF /* ItemCondition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemCondition.swift; sourceTree = "<group>"; };
+		41756F732EBAAA13006C2AFF /* OrderStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderStatus.swift; sourceTree = "<group>"; };
+		41756F762EBAAA93006C2AFF /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		41756F782EBAAAC2006C2AFF /* ItemViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemViewModel.swift; sourceTree = "<group>"; };
+		41756F7A2EBAAADC006C2AFF /* CartViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewModel.swift; sourceTree = "<group>"; };
+		41756F7C2EBAAAF9006C2AFF /* OrderViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderViewModel.swift; sourceTree = "<group>"; };
+		41756F7E2EBAAB16006C2AFF /* UserManagementViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserManagementViewModel.swift; sourceTree = "<group>"; };
+		41756F822EBAB0B5006C2AFF /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		41756F842EBAB0C4006C2AFF /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		41756FA62EBAB5E7006C2AFF /* UserTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserTabView.swift; sourceTree = "<group>"; };
+		41756FA82EBAB611006C2AFF /* MarketplaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketplaceView.swift; sourceTree = "<group>"; };
+		41756FAA2EBAB627006C2AFF /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		41756FAC2EBAB636006C2AFF /* OrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersView.swift; sourceTree = "<group>"; };
+		41756FAE2EBAB6A0006C2AFF /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		4177F9212EC13A9700B4354E /* ItemRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemRowView.swift; sourceTree = "<group>"; };
+		4177F9232EC13AC900B4354E /* OrderCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderCardView.swift; sourceTree = "<group>"; };
+		4177F9252EC13C2000B4354E /* UserCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserCardView.swift; sourceTree = "<group>"; };
+		4177F9272EC13C7B00B4354E /* CartItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartItemView.swift; sourceTree = "<group>"; };
+		4177F9292EC13CD300B4354E /* SearchBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchBarView.swift; sourceTree = "<group>"; };
+		4177F92B2EC13D0500B4354E /* EmptyStateView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyStateView.swift; sourceTree = "<group>"; };
+		4177F92D2EC1A20700B4354E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		4177F92F2EC1A2E800B4354E /* CheckoutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckoutView.swift; sourceTree = "<group>"; };
+		41BEBF2C2EB968B6000F89C3 /* SportXIOSP.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SportXIOSP.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		41E456DB2EC11FE700D7FC76 /* AdminTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminTabView.swift; sourceTree = "<group>"; };
+		41E456F72EC131FA00D7FC76 /* AdminUsersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminUsersView.swift; sourceTree = "<group>"; };
+		41E456F92EC1331E00D7FC76 /* AdminItemsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminItemsView.swift; sourceTree = "<group>"; };
+		41E456FB2EC1335500D7FC76 /* AdminOrdersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminOrdersView.swift; sourceTree = "<group>"; };
+		41E456FD2EC1338800D7FC76 /* AdminAddItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddItemView.swift; sourceTree = "<group>"; };
+		41E456FF2EC133CB00D7FC76 /* AdminEditItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminEditItemView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		41BEBF292EB968B6000F89C3 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41756F522EB96E23006C2AFF /* FirebaseCore in Frameworks */,
+				41756F542EB96E35006C2AFF /* FirebaseAuth in Frameworks */,
+				41756F502EB96DEC006C2AFF /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		41756F4E2EB96DEC006C2AFF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		41756F5A2EBAA702006C2AFF /* SportXIOSP */ = {
+			isa = PBXGroup;
+			children = (
+				415F13F62ED7D5A800839337 /* Info.plist */,
+				41756F802EBAB091006C2AFF /* Views */,
+				41756F752EBAAA5B006C2AFF /* ViewModels */,
+				41756F612EBAA76A006C2AFF /* Models */,
+				41756F602EBAA742006C2AFF /* Resources */,
+				41756F5F2EBAA70A006C2AFF /* App */,
+				41756F582EBAA702006C2AFF /* GoogleService-Info.plist */,
+			);
+			path = SportXIOSP;
+			sourceTree = "<group>";
+		};
+		41756F5F2EBAA70A006C2AFF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				41756F592EBAA702006C2AFF /* SportXIOSPApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		41756F602EBAA742006C2AFF /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				41756F562EBAA702006C2AFF /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		41756F612EBAA76A006C2AFF /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				41756F6C2EBAA8C7006C2AFF /* Enums */,
+				41756F622EBAA791006C2AFF /* User.swift */,
+				41756F642EBAA800006C2AFF /* SportItem.swift */,
+				41756F662EBAA837006C2AFF /* CartItem.swift */,
+				41756F682EBAA85C006C2AFF /* Order.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		41756F6C2EBAA8C7006C2AFF /* Enums */ = {
+			isa = PBXGroup;
+			children = (
+				41756F6D2EBAA8DB006C2AFF /* UserRole.swift */,
+				41756F6F2EBAA949006C2AFF /* ItemCategory.swift */,
+				41756F712EBAA9A6006C2AFF /* ItemCondition.swift */,
+				41756F732EBAAA13006C2AFF /* OrderStatus.swift */,
+			);
+			path = Enums;
+			sourceTree = "<group>";
+		};
+		41756F752EBAAA5B006C2AFF /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				41756F762EBAAA93006C2AFF /* AuthViewModel.swift */,
+				41756F782EBAAAC2006C2AFF /* ItemViewModel.swift */,
+				41756F7A2EBAAADC006C2AFF /* CartViewModel.swift */,
+				41756F7C2EBAAAF9006C2AFF /* OrderViewModel.swift */,
+				41756F7E2EBAAB16006C2AFF /* UserManagementViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		41756F802EBAB091006C2AFF /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				41756F8B2EBAB12A006C2AFF /* Common */,
+				41756F8A2EBAB11B006C2AFF /* Components */,
+				41756F892EBAB113006C2AFF /* Admin */,
+				41756F882EBAB109006C2AFF /* User */,
+				41756F812EBAB097006C2AFF /* Authentication */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		41756F812EBAB097006C2AFF /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				41756F822EBAB0B5006C2AFF /* LoginView.swift */,
+				41756F842EBAB0C4006C2AFF /* SignUpView.swift */,
+			);
+			path = Authentication;
+			sourceTree = "<group>";
+		};
+		41756F882EBAB109006C2AFF /* User */ = {
+			isa = PBXGroup;
+			children = (
+				41756FA62EBAB5E7006C2AFF /* UserTabView.swift */,
+				41756FA82EBAB611006C2AFF /* MarketplaceView.swift */,
+				41756FAA2EBAB627006C2AFF /* CartView.swift */,
+				41756FAC2EBAB636006C2AFF /* OrdersView.swift */,
+				41756FAE2EBAB6A0006C2AFF /* ProfileView.swift */,
+				4177F92F2EC1A2E800B4354E /* CheckoutView.swift */,
+			);
+			path = User;
+			sourceTree = "<group>";
+		};
+		41756F892EBAB113006C2AFF /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				41E456DB2EC11FE700D7FC76 /* AdminTabView.swift */,
+				41E456F72EC131FA00D7FC76 /* AdminUsersView.swift */,
+				41E456F92EC1331E00D7FC76 /* AdminItemsView.swift */,
+				41E456FB2EC1335500D7FC76 /* AdminOrdersView.swift */,
+				41E456FD2EC1338800D7FC76 /* AdminAddItemView.swift */,
+				41E456FF2EC133CB00D7FC76 /* AdminEditItemView.swift */,
+				415F13EE2ED7ACD900839337 /* AdminProfileView.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		41756F8A2EBAB11B006C2AFF /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				415F13F02ED7CEEE00839337 /* DebugCartView.swift */,
+				4177F9212EC13A9700B4354E /* ItemRowView.swift */,
+				4177F9232EC13AC900B4354E /* OrderCardView.swift */,
+				4177F9252EC13C2000B4354E /* UserCardView.swift */,
+				4177F9272EC13C7B00B4354E /* CartItemView.swift */,
+				4177F9292EC13CD300B4354E /* SearchBarView.swift */,
+				4177F92B2EC13D0500B4354E /* EmptyStateView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		41756F8B2EBAB12A006C2AFF /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				4177F92D2EC1A20700B4354E /* ContentView.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
 		41BEBF232EB968B6000F89C3 = {
 			isa = PBXGroup;
 			children = (
-				41BEBF2E2EB968B6000F89C3 /* SportXIOSP */,
+				41756F5A2EBAA702006C2AFF /* SportXIOSP */,
+				41756F4E2EB96DEC006C2AFF /* Frameworks */,
 				41BEBF2D2EB968B6000F89C3 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -60,11 +283,11 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				41BEBF2E2EB968B6000F89C3 /* SportXIOSP */,
-			);
 			name = SportXIOSP;
 			packageProductDependencies = (
+				41756F4F2EB96DEC006C2AFF /* FirebaseFirestore */,
+				41756F512EB96E23006C2AFF /* FirebaseCore */,
+				41756F532EB96E35006C2AFF /* FirebaseAuth */,
 			);
 			productName = SportXIOSP;
 			productReference = 41BEBF2C2EB968B6000F89C3 /* SportXIOSP.app */;
@@ -94,6 +317,9 @@
 			);
 			mainGroup = 41BEBF232EB968B6000F89C3;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				41756F4D2EB96DBF006C2AFF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 41BEBF2D2EB968B6000F89C3 /* Products */;
 			projectDirPath = "";
@@ -109,6 +335,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				41756F5D2EBAA702006C2AFF /* Assets.xcassets in Resources */,
+				41756F5E2EBAA702006C2AFF /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +347,43 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4177F9282EC13C7B00B4354E /* CartItemView.swift in Sources */,
+				41E457002EC133CB00D7FC76 /* AdminEditItemView.swift in Sources */,
+				4177F9262EC13C2000B4354E /* UserCardView.swift in Sources */,
+				41756F692EBAA85C006C2AFF /* Order.swift in Sources */,
+				41E456FC2EC1335500D7FC76 /* AdminOrdersView.swift in Sources */,
+				41756F6E2EBAA8DB006C2AFF /* UserRole.swift in Sources */,
+				41756F702EBAA949006C2AFF /* ItemCategory.swift in Sources */,
+				41756F7B2EBAAADC006C2AFF /* CartViewModel.swift in Sources */,
+				41756F7D2EBAAAF9006C2AFF /* OrderViewModel.swift in Sources */,
+				41756F722EBAA9A6006C2AFF /* ItemCondition.swift in Sources */,
+				4177F9242EC13AC900B4354E /* OrderCardView.swift in Sources */,
+				41756F792EBAAAC2006C2AFF /* ItemViewModel.swift in Sources */,
+				41756F852EBAB0C4006C2AFF /* SignUpView.swift in Sources */,
+				4177F92E2EC1A20700B4354E /* ContentView.swift in Sources */,
+				41756F7F2EBAAB16006C2AFF /* UserManagementViewModel.swift in Sources */,
+				41756F652EBAA800006C2AFF /* SportItem.swift in Sources */,
+				41E456F82EC131FA00D7FC76 /* AdminUsersView.swift in Sources */,
+				4177F9222EC13A9700B4354E /* ItemRowView.swift in Sources */,
+				41756FAD2EBAB636006C2AFF /* OrdersView.swift in Sources */,
+				41756FA72EBAB5E7006C2AFF /* UserTabView.swift in Sources */,
+				41756FA92EBAB611006C2AFF /* MarketplaceView.swift in Sources */,
+				41756F5C2EBAA702006C2AFF /* SportXIOSPApp.swift in Sources */,
+				41756F772EBAAA93006C2AFF /* AuthViewModel.swift in Sources */,
+				41E456DC2EC11FE700D7FC76 /* AdminTabView.swift in Sources */,
+				41756FAB2EBAB627006C2AFF /* CartView.swift in Sources */,
+				41756FAF2EBAB6A0006C2AFF /* ProfileView.swift in Sources */,
+				4177F9302EC1A2E800B4354E /* CheckoutView.swift in Sources */,
+				41E456FE2EC1338800D7FC76 /* AdminAddItemView.swift in Sources */,
+				4177F92C2EC13D0500B4354E /* EmptyStateView.swift in Sources */,
+				41756F672EBAA837006C2AFF /* CartItem.swift in Sources */,
+				415F13EF2ED7ACD900839337 /* AdminProfileView.swift in Sources */,
+				41756F742EBAAA13006C2AFF /* OrderStatus.swift in Sources */,
+				41756F832EBAB0B5006C2AFF /* LoginView.swift in Sources */,
+				41E456FA2EC1331E00D7FC76 /* AdminItemsView.swift in Sources */,
+				415F13F12ED7CEF600839337 /* DebugCartView.swift in Sources */,
+				4177F92A2EC13CD300B4354E /* SearchBarView.swift in Sources */,
+				41756F632EBAA791006C2AFF /* User.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -253,6 +518,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SportXIOSP/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -284,6 +550,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SportXIOSP/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +595,35 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		41756F4D2EB96DBF006C2AFF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		41756F4F2EB96DEC006C2AFF /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 41756F4D2EB96DBF006C2AFF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		41756F512EB96E23006C2AFF /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 41756F4D2EB96DBF006C2AFF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		41756F532EB96E35006C2AFF /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 41756F4D2EB96DBF006C2AFF /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 41BEBF242EB968B6000F89C3 /* Project object */;
 }
